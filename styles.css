@@ -1,0 +1,142 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.btn-subir {
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    background-color: #a53086;
+    color: white;
+    padding: 12px;
+    font-size: 24px;
+    text-decoration: none;
+    border: 10px ridge #000000;
+    border-radius: 50%;
+    z-index: 1000;
+}
+
+.btn-subir:hover {
+    background-color: #8b008b;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    background-color: white
+}
+
+th{
+    color: white;
+    background-color: #C7249B;
+    font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', 'Helvetica Rounded', sans-serif;
+    border: 2px solid #6c0651;
+}
+
+.capa{
+    width: 1000px;
+    height: 400px;
+    object-fit: cover;
+    border: 2px solid #CF1762 ;
+    display: block;
+    padding: 0;
+}
+
+.principal{
+    border: 10px groove #CF1762;
+    background-color: white;
+    width: 1000px;
+}
+
+.links{
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #CF1762;
+}
+
+.links td{
+    border-bottom: 1px solid #aaa;
+    padding-top: 12px;
+    padding-bottom: 8px;
+    padding-left: 0px;
+}
+
+.titulos{
+    text-align: center;
+    font-family: 'Arial Black', 'Bold Black', sans-serif;
+    font-size: 20px;
+    background-color: #F9A5CE;
+    border: 2px solid #cb7bb6;
+    padding: 5px;
+}
+
+.layer-img{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #CF1762;
+}
+
+.layer-img img{
+    width: 300px;
+    height: auto;
+    border: 2px solid black;
+}
+
+.text{
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    background-color: #F5EAEA;
+    border: 2px solid #CF1762;
+}
+
+.text h1{
+    color: #C52A9B;
+}
+
+.text ol{
+    text-align: left;
+    list-style-position: inside;
+}
+
+.inner-table{
+    width: 600px;
+    border: 10px groove #CF1762;
+}
+
+.layer-table{
+    display: flex;
+    justify-content: center;
+    background-color: #F5EAEA;
+}
+
+.layer-table th{
+    background-color: #FCF000;
+    color: black;
+    border: 2px solid #CF1762;
+}
+
+.layer-madre{
+    text-align: center;
+    border: 2px solid #CF1762;
+}
+
+.layer-madre img{
+    border: 2px solid black;
+}
+
+.texto-mt-azul{
+    background-color: #1500fc;
+    color: white;
+    border: 2px solid #CF1762;
+}
+
+.texto-mt{
+    background-color: white;
+    color: black;
+    border: 2px solid #CF1762;
+}
+
